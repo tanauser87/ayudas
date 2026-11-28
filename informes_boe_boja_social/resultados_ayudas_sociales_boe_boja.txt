@@ -10764,3 +10764,66 @@ Novedades incorporadas en esta ejecucion: 6
 Coincidencias totales en el periodo revisado: 32
 Incidencias: 1
 - 2026-11-25: BOE / detalle https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700: HTTPError: HTTP Error 404: Not Found
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-11-19 a 2026-11-28
+Ejecucion: 2026-11-28 16:45:27 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Orden ISM/1277/2026, de 20 de noviembre, por la que se aprueban las bases reguladoras para la concesión de subvenciones para la ejecución y evaluación de proyectos de innovación y experimentación social con el objetivo de fomentar la inclusión de personas en situación de vulnerabilidad.
+Entidad convocante: MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-11-28
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-11-28
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: diez días
+Dia incorporado al TXT: 2026-11-28
+Beneficiarios/encaje detectado: pusieron en marcha proyectos piloto de itinerarios de inclusión dirigidos principalmente a personas beneficiarias del Ingreso Mínimo Vital y evaluados acorde a los más altos estándares científicos, en concreto mediante la metodología experimental de ensayos controlados aleatorizados. Entre los resultados de esta experiencia destaca el informe «Palancas para la Inclusión», que incluye un decálogo d
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, financiacion, financiación, tercer sector, asociaciones, asociacion, asociación
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25078
+PDF oficial: https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25078.pdf
+
+2. Orden TDF/1278/2026, de 19 de noviembre, por la que se establecen las bases reguladoras para la concesión de ayudas destinadas a la realización de proyectos que impulsen el desarrollo de las tecnologías cuánticas y el ecosistema cuántico en España.
+Entidad convocante: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-11-28
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-11-28
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: tres mes
+Dia incorporado al TXT: 2026-11-28
+Beneficiarios/encaje detectado: aluación de las solicitudes que son objetivos, públicos y conocidos previamente por los potenciales beneficiarios. Del mismo modo, define con claridad los requisitos de acceso a las ayudas, las actuaciones subvencionables, las obligaciones de los beneficiarios, los criterios de graduación de posibles incumplimientos y el procedimiento de concesión aplicable, permitiendo a los interesados conocer d
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, financiacion, financiación, entidades sin animo de lucro, entidades sin ánimo de lucro, sin animo de lucro, sin ánimo de lucro
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25080
+PDF oficial: https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25080.pdf
+
+3. Real Decreto 1073/2026, de 26 de noviembre, por el que se regula la concesión directa de diversas subvenciones a las universidades españolas integradas en Alianzas Europeas de Universidades seleccionadas por la Comisión Europea.
+Entidad convocante: MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-11-28
+Fecha de apertura: 1 de enero de 2026
+Fecha de cierre: 30 de junio de 2027
+Dia incorporado al TXT: 2026-11-28
+Beneficiarios/encaje detectado: nanciación nacional complementaria. Esta circunstancia, unida al carácter singular de las entidades beneficiarias y a la finalidad de consolidar su participación en estructuras estables de cooperación universitaria europea, justifica la procedencia de establecer esta línea de ayudas, de conformidad con lo previsto en el artículo 8.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones. A
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, concesion directa de subvenciones, concesión directa de subvenciones, convocatoria, financiacion, financiación, asociaciones, fundacion, fundación
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25028
+PDF oficial: https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25028.pdf
+
+4. Real Decreto 1061/2026, de 26 de noviembre, por el que se regula la concesión directa de una subvención a la Comunidad Autónoma de Aragón para la financiación de inversiones en la provincia de Teruel que favorezcan la generación de actividad económica en dicha provincia.
+Entidad convocante: MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-11-28
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-11-28
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: quince días
+Dia incorporado al TXT: 2026-11-28
+Beneficiarios/encaje detectado: nte el Fondo de Compensación Interterritorial (FCI), previsto en el citado artículo, del cual no es beneficiaria la Comunidad Autónoma de Aragón por su nivel de renta. No obstante, existen desigualdades estructurales internas en la Comunidad Autónoma de Aragón que afectan a la provincia de Teruel y sobre las que la política regional no puede actuar eficazmente con los mecanismos generales disponib
+Coincidencias: subvencion, subvenciones, ayudas, bases reguladoras, convocatoria, financiacion, financiación, servicios sociales
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25026
+PDF oficial: https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25026.pdf
+
+Novedades incorporadas en esta ejecucion: 4
+Coincidencias totales en el periodo revisado: 36
