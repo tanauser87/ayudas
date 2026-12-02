@@ -10853,3 +10853,92 @@ Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban 
 
 Novedades incorporadas en esta ejecucion: 0
 Coincidencias totales en el periodo revisado: 20
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-11-23 a 2026-12-02
+Ejecucion: 2026-12-02 04:14:18 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Resolución de 19 de noviembre de 2026, de la Dirección General de Cooperación Autonómica y Local, por la que se publica el Convenio con la Fundación para Estudios Parlamentarios y del Estado Autonómico «Manuel Giménez Abad», relativo a la concesión directa de una subvención para la realización de actividades para el estudio del modelo territorial español.
+Entidad convocante: MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-01
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-01
+Fecha de cierre: 31 de diciembre de 2027
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: dio del modelo territorial español, con carácter previo a la formalización del convenio, la entidad beneficiaria ha acreditado mediante declaración responsable no estar incursa en ninguna de las prohibiciones previstas en el artículo 13.2 de la Ley 38/2003, de 17 de noviembre. Asimismo, de conformidad con el artículo 13.2.e) de la Ley 38/2003, de 17 de noviembre y los artículos 18 al 29 del Reglam
+Coincidencias: subvencion, subvenciones, ayudas, financiacion, financiación, fundaciones, fundacion, fundación, igualdad
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25276
+PDF oficial: https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25276.pdf
+
+2. Extracto de la Resolución de 27 de noviembre de 2026 de la Secretaría de Estado de Cultura por la que se convocan subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas, correspondientes al año 2027.
+Entidad convocante: MINISTERIO DE CULTURA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-01
+Fecha de apertura: 27 de noviembre de 2026
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: onal de Subvenciones (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/945340) Primero. Beneficiarios: Podrán solicitar estas subvenciones las siguientes entidades: Instituciones sin fines de lucro con residencia fiscal en España: Fundaciones privadas, asociaciones, federaciones, confederaciones y organizaciones no gubernamentales no pertenecientes al sector público y legalmente consti
+Coincidencias: subvenciones, ayudas, bases reguladoras, convocatoria, convocan, asociaciones, fundaciones, organizaciones no gubernamentales, igualdad
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39778
+PDF oficial: https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-B-2026-39778.pdf
+
+3. Orden ITU/1291/2026, de 27 de noviembre, por la que se establecen las bases reguladoras para la concesión de ayudas a las pymes a través de los Digital Innovation Hubs.
+Entidad convocante: MINISTERIO DE INDUSTRIA Y TURISMO
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-01
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-01
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: un mes
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: es que formen parte de un EDIH actuarán como prestadoras de los servicios contratados por las pymes beneficiarias. Los EDIH desempeñan un papel crucial en la creación de ecosistemas de innovación digital a nivel regional, nacional y europeo. Además, contribuyen a la difusión de tecnologías emergentes, alineándose con las prioridades estratégicas de la Unión Europea en materia de transformación dig
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, financiacion, financiación, fundaciones, fundacion, fundación, igualdad
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25274
+PDF oficial: https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25274.pdf
+
+4. Resolución de 26 de noviembre de 2026, de la Delegación Territorial de Educación en Huelva, de concesión de subvenciones a la línea: Asociaciones sin ánimo de lucro de o pro inmigrantes para el desarrollo de programas dirigidos a la Mediación Intercultural, Ámbito Provincial, para el curso escolar 2026/27, Línea 8, al amparo de la Orden de 15 de abril de 2011 y de la Resolución de 12 de junio de 2026 (BOJA 116, de 18 de junio de 2026).
+Entidad convocante: Consejería de Educación
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-01
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-01
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: 30 días
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: zados los documentos contables por la Intervención Provincial. Sexto. Obligaciones de las entidades beneficiarias. Las entidades beneficiarias tendrán las obligaciones previstas en el artículo 14 de la Ley General de Subvenciones y en el artículo 24 de la Orden de 15 de abril de 2011, por la que se establecen las bases reguladoras para la concesión de estas subvenciones. Séptimo. Justificación de
+Coincidencias: subvenciones, sin animo de lucro, sin ánimo de lucro, asociaciones
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/232/38.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/232/BOJA26-232-00003-15801-01_00347028.pdf
+
+5. Resolución de 26 de noviembre de 2026, de la Delegación Territorial de Educación en Huelva, de concesión de subvenciones a las asociaciones sin ánimo de lucro para la prevención, seguimiento y control del absentismo escolar, durante el curso escolar 2026/2027, Línea 5, al amparo de la Orden de 15 de abril de 2011 y de la Resolución de 12 de Junio de 2026 (BOJA núm. 116, de 18 de Junio de 2026).
+Entidad convocante: Consejería de Educación
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-01
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-01
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: dos mes
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: mo escolar durante el curso 2026/2027. Segundo. Otorgar dichas subvenciones a las entidades locales beneficiarias relacionadas en el Anexo I. Tercero. Desestimar las restantes solicitudes que han participado en la convocatoria por los motivos que se especifican en el Anexo II. Cuarto. El plazo de ejecución de los programas, para la prevención, el seguimiento y control del absentismo escolar, será
+Coincidencias: subvenciones, sin animo de lucro, sin ánimo de lucro, asociaciones
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/232/37.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/232/BOJA26-232-00003-15799-01_00347026.pdf
+
+6. Resolución de 26 de noviembre de 2026, de la Delegación Territorial de Sanidad y Consumo en Córdoba, por la que se hace pública la relación de subvenciones concedidas en régimen de concurrencia competitiva, para el mantenimiento de sedes de entidades privadas sin ánimo de lucro dedicadas al ámbito de las adicciones (Línea 1) durante el ejercicio 2026.
+Entidad convocante: Consejería de Presidencia, Sanidad y Emergencias
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-02
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-02
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-02
+Beneficiarios/encaje detectado: consumo Familias e igualdad Atención administrativa e impuestos Tráfico y transporte Medio ambiente Asociaciones y voluntariado Cultura, ocio y deporte Justicia, seguridad y emergencias Tecnologías de la Información y Comunicación Contratación pública Empresas y profesionales Sectores de actividad Agricultura, ganadería y pesca Energía Sanitario Ver más Transparencia Transparencia Entender la tran
+Coincidencias: subvenciones, sin animo de lucro, sin ánimo de lucro
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/233/59.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/233/BOJA26-233-00001-15858-01_00347085.pdf
+
+Novedades incorporadas en esta ejecucion: 6
+Coincidencias totales en el periodo revisado: 22
