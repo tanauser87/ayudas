@@ -11133,3 +11133,27 @@ PDF oficial: https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25477.pdf
 
 Novedades incorporadas en esta ejecucion: 5
 Coincidencias totales en el periodo revisado: 32
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-11-26 a 2026-12-05
+Ejecucion: 2026-12-05 16:51:59 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Orden SND/1339/2026, de 25 de noviembre, por la que se aprueban las bases reguladoras y se convoca la selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan», del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza, cofinanciado por el Fondo Social Europeo Plus (FSE+).
+Entidad convocante: MINISTERIO DE SANIDAD
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-05
+Fecha de apertura: 1 de diciembre de 2026
+Fecha de cierre: 31 de diciembre de 2029
+Dia incorporado al TXT: 2026-12-05
+Beneficiarios/encaje detectado: bó la segunda convocatoria de este programa, igualmente dirigido a estas entidades como potenciales beneficiarias de esta medida a través del procedimiento de selección de operaciones. La experiencia de estas convocatorias ha puesto de manifiesto que la escalabilidad territorial de la medida 7.L.08 a todo el territorio nacional, tal como aparece definida la medida en el propio Programa, exige inco
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, financiacion, financiación, tercer sector, asociaciones, asociacion, asociación
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25626
+PDF oficial: https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf
+
+Novedades incorporadas en esta ejecucion: 1
+Coincidencias totales en el periodo revisado: 31
