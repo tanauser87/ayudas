@@ -11170,3 +11170,40 @@ Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban 
 
 Novedades incorporadas en esta ejecucion: 0
 Coincidencias totales en el periodo revisado: 25
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-11-28 a 2026-12-07
+Ejecucion: 2026-12-07 21:00:12 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.
+Entidad convocante: MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-07
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-07
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: diez días hábiles
+Dia incorporado al TXT: 2026-12-07
+Beneficiarios/encaje detectado: y reembolso, así como su régimen de garantías, de incumplimiento y de recaudación. En cuanto a los beneficiarios de las ayudas reguladas en esta Orden, podrán ser universidades, centros públicos de I+D+I, centros tecnológicos y entidades públicas y privadas sin ánimo de lucro vinculadas a la ciencia, la tecnología, la investigación y la innovación, y empresas. Las convocatorias podrán concretar, d
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, financiacion, financiación, sin animo de lucro, sin ánimo de lucro, asociaciones, asociacion
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728
+PDF oficial: https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25728.pdf
+
+2. Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Sanidad, por la que se publica la Adenda de prórroga y modificación del Convenio con el Consejo General de Colegios de Ópticos-Optometristas, por el que se regulan las condiciones de colaboración entre ambas partes en el marco del programa de ayudas directas para la obtención de equipos de ayuda visual dirigido a la población menor de dieciséis años inclusive con problemas de refracción.
+Entidad convocante: MINISTERIO DE SANIDAD
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-07
+Fecha de apertura: 31 de diciembre de 2026
+Fecha de cierre: 31 de julio de 2027
+Dia incorporado al TXT: 2026-12-07
+Beneficiarios/encaje detectado: el procedimiento a seguir en casos de devolución del producto subvencionado por parte de la persona beneficiaria o de su padre/madre/persona responsable de la tutela. En consecuencia, la antigua cláusula decimonovena del convenio se numera como la nueva cláusula vigésima. Se ha ajustado el redactado del convenio para seguir las directrices relativas al lenguaje inclusivo. Por último, se ajusta el
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, financiacion, financiación, infancia, menores
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25723
+PDF oficial: https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25723.pdf
+
+Novedades incorporadas en esta ejecucion: 2
+Coincidencias totales en el periodo revisado: 23
