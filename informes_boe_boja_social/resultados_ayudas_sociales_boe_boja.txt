@@ -11307,3 +11307,27 @@ PDF oficial: https://www.juntadeandalucia.es/boja/2026/238/BOJA26-238-00001-1629
 
 Novedades incorporadas en esta ejecucion: 4
 Coincidencias totales en el periodo revisado: 13
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-03 a 2026-12-12
+Ejecucion: 2026-12-12 00:47:46 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Resolución de 26 de noviembre de 2026, de la Dirección de la Agencia Española de Cooperación Internacional para el Desarrollo, por la que se publica el Convenio con la Agence Pour la Promotion et le Développement du Nord, como entidad colaboradora de la Subvención concedida al Conseil Régional de Tanger-Tétouan-Alhoceïma, para financiar la intervención titulada «Economía de los cuidados, escuela inclusiva y empoderamiento de las mujeres en la región de Tánger-Tetuán-Alhucemas».
+Entidad convocante: MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-11
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-11
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: cinco días hábiles
+Dia incorporado al TXT: 2026-12-12
+Beneficiarios/encaje detectado: solidaridad global, se podrá establecer que la entrega y distribución de los fondos públicos a los beneficiarios y la colaboración en la gestión de las subvenciones y ayudas de cooperación para el desarrollo sostenible a los beneficiarios se efectúe a través de una entidad colaboradora. Sexto. Que la entidad colaboradora cumple los requisitos para actuar como entidad colaboradora en los términos
+Coincidencias: subvencion, subvenciones, ayudas, bases reguladoras, cooperacion internacional, cooperación internacional
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26073
+PDF oficial: https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26073.pdf
+
+Novedades incorporadas en esta ejecucion: 1
+Coincidencias totales en el periodo revisado: 11
