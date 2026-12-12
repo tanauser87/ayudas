@@ -11331,3 +11331,40 @@ PDF oficial: https://www.boe.es/boe/dias/2026/12/11/pdfs/BOE-A-2026-26073.pdf
 
 Novedades incorporadas en esta ejecucion: 1
 Coincidencias totales en el periodo revisado: 11
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-03 a 2026-12-12
+Ejecucion: 2026-12-12 23:32:39 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Corrección de errores del Real Decreto 852/2026, de 21 de octubre, por el que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.
+Entidad convocante: MINISTERIO DE CULTURA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-12
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-12
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-12
+Beneficiarios/encaje detectado: l que se regula la concesión directa de subvenciones para gastos de funcionamiento de fundaciones y asociaciones vinculadas con partidos políticos con representación en las Cortes Generales que realicen actividades de estudio y desarrollo del pensamiento político y social.. I. Disposiciones generales - MINISTERIO DE CULTURA - Subvenciones. Advertido error en el Real Decreto 852/2026, de 21 de octu
+Coincidencias: subvenciones, concesion directa de subvenciones, concesión directa de subvenciones, asociaciones, fundaciones
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26112
+PDF oficial: https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26112.pdf
+
+2. Orden TDF/1354/2026, de 3 de diciembre, por la que se aprueban las bases reguladoras para la concesión de becas para sufragar los gastos ocasionados por la preparación de las pruebas selectivas de ingreso por turno libre en los Cuerpos y escalas de la Administración General del Estado del subgrupo A1 adscritos a la Secretaría de Estado de Función Pública y gestionados por el Instituto Nacional de Administración Pública, O. A.
+Entidad convocante: MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-12
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-12
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: diez días hábiles
+Dia incorporado al TXT: 2026-12-12
+Beneficiarios/encaje detectado: s por el Instituto Nacional de Administración Pública, O. A. Artículo 2. Requisitos de las personas beneficiarias. 1. Podrán ser beneficiarias de las becas previstas en la presente orden las personas físicas, en el momento que determine la convocatoria, reúnan los siguientes requisitos: a) Tener la nacionalidad española o ser nacional de algún Estado miembro de la Unión Europea con residencia lega
+Coincidencias: subvencion, subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, discapacidad, igualdad, violencia de genero, violencia de género
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26172
+PDF oficial: https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26172.pdf
+
+Novedades incorporadas en esta ejecucion: 2
+Coincidencias totales en el periodo revisado: 13
