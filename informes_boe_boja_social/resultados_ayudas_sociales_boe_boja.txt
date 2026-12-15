@@ -11381,3 +11381,27 @@ Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban 
 
 Novedades incorporadas en esta ejecucion: 0
 Coincidencias totales en el periodo revisado: 10
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-06 a 2026-12-15
+Ejecucion: 2026-12-15 03:21:10 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Resolución de 1 de diciembre de 2026, de la Dirección General de Inclusión, Convivencia y Participación, por la que se aprueban las subvenciones concedidas a las federaciones y confederaciones de ámbito superior al provincial, de asociaciones específicas de madres, padres y familiares del alumnado con necesidades específicas de apoyo educativo por presentar altas capacidades o necesidades educativas especiales, para la realización de actividades fuera del horario lectivo en todos los niveles educativos, salvo el universitario, durante el curso 2026/2027.
+Entidad convocante: Consejería de Educación
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-15
+Fecha de apertura: 1 de septiembre de 2026
+Fecha de cierre: 31 de agosto de 2027
+Dia incorporado al TXT: 2026-12-15
+Beneficiarios/encaje detectado: enidos con fondos públicos que han obtenido la puntuación suficiente para tener la consideración de beneficiarias provisionales, para la realización de actividades fuera del horario lectivo en todos los niveles educativos, salvo el universitario durante el curso 2026/2027. Debido a que los proyectos presentados inicialmente solicitaban un presupuesto mayor al provisionalmente concedido, y de confo
+Coincidencias: subvenciones, asociaciones
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/240/41.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/240/BOJA26-240-00007-16400-01_00347625.pdf
+
+Novedades incorporadas en esta ejecucion: 1
+Coincidencias totales en el periodo revisado: 8
