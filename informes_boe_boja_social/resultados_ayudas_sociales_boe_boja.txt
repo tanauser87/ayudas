@@ -11481,3 +11481,16 @@ PDF oficial: https://www.juntadeandalucia.es/boja/2026/241/BOJA26-241-00001-1648
 
 Novedades incorporadas en esta ejecucion: 5
 Coincidencias totales en el periodo revisado: 13
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-07 a 2026-12-16
+Ejecucion: 2026-12-16 18:29:26 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban registradas.
+
+Novedades incorporadas en esta ejecucion: 0
+Coincidencias totales en el periodo revisado: 13
