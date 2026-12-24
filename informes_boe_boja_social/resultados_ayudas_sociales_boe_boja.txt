@@ -11811,3 +11811,53 @@ PDF oficial: https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26983.pdf
 
 Novedades incorporadas en esta ejecucion: 6
 Coincidencias totales en el periodo revisado: 11
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-15 a 2026-12-24
+Ejecucion: 2026-12-24 15:12:13 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Extracto de la Resolución de 22 de diciembre de 2026, de la Dirección del Instituto de Salud Carlos III, O.A., M.P., por la que se aprueba la convocatoria correspondiente al año 2027 mediante tramitación anticipada de concesión de subvenciones de la Acción Estratégica en Salud (Líneas Estratégicas de Investigación en Salud 2024-2027).
+Entidad convocante: MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-24
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-24
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-24
+Beneficiarios/encaje detectado: onal de Subvenciones (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950939) Primero. Beneficiarios: a) Las entidades que tengan personalidad jurídica propia, estén válidamente constituidas y tengan residencia fiscal o un establecimiento permanente en España y que desarrollen actividades de I+D+I en Biomedicina o en Ciencias y Tecnologías de la Salud, conforme a una de las siguientes
+Coincidencias: subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, sin animo de lucro, sin ánimo de lucro
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42360
+PDF oficial: https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42360.pdf
+
+2. Resolución de 17 de diciembre de 2026, de la Delegación Territorial de Vivienda, Juventud y Ordenación del Territorio y de Fomento y Movilidad en Málaga, por la que se amplía el plazo de ejecución de determinadas actuaciones de la Línea 3 de subvenciones para la rehabilitación a nivel de edificio, de la Orden de 26 de septiembre de 2022, por la que se efectúa convocatoria, en régimen de concurrencia no competitiva, de subvenciones para la rehabilitación a nivel de edificio, la mejora de la eficiencia energética en viviendas, la elaboración del libro del edificio existente para la rehabilitación y la redacción de proyectos de rehabilitación, en el marco del Plan de Recuperación, Transformación y Resiliencia, en la Comunidad Autónoma de Andalucía.
+Entidad convocante: Consejería de Vivienda, Juventud y Ordenación del Territorio
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-24
+Fecha de apertura: 17 de diciembre de 2026
+Fecha de cierre: 31 de diciembre de 2026
+Dia incorporado al TXT: 2026-12-24
+Beneficiarios/encaje detectado: pia iniciativa, como consecuencia de petición razonada de otros órganos o a instancia de la persona beneficiaria. En virtud de sus competencias, la persona titular de la Delegación Territorial de Vivienda, Juventud y Ordenación del Territorio y Fomento y Movilidad en Málaga, RESUELVE Primero. Ampliar el plazo de ejecución de las actuaciones con plazo de ejecución no vencido, de la Línea 3 «subvenc
+Coincidencias: subvenciones, convocatoria, juventud
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/247/9.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00003-17059-01_00348284.pdf
+
+3. Resolución de 18 de diciembre de 2026, de la Dirección General de Formación en el ámbito laboral, por la que se modifica la Resolución de 27 de noviembre de 2025, de la Dirección General de Formación Profesional para el Empleo, por la que se efectúa la convocatoria para el año 2025 para la concesión de subvenciones públicas regladas, en régimen de concurrencia competitiva, destinadas a la financiación de la oferta formativa de Formación Profesional para el Empleo dirigida a personas con discapacidad desempleadas.
+Entidad convocante: Consejería de Empleo, Empresa y Trabajo Autónomo
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-24
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-24
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-24
+Beneficiarios/encaje detectado: centaje de jornada formativa y el rango temporal en el cómputo mensual de las faltas. Las entidades beneficiarias han tenido la obligación de utilizar la plataforma para la gestión, seguimiento y evaluación de la Formación Profesional para el Empleo en Andalucía (en adelante PROFEUS+A), para la gestión del seguimiento y ejecución de las actividades formativas subvencionadas. El diseño de esta plat
+Coincidencias: subvenciones, convocatoria, financiacion, financiación, discapacidad
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/247/5.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/247/BOJA26-247-00002-16993-01_00348218.pdf
+
+Novedades incorporadas en esta ejecucion: 3
+Coincidencias totales en el periodo revisado: 12
