@@ -11887,3 +11887,27 @@ Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban 
 
 Novedades incorporadas en esta ejecucion: 0
 Coincidencias totales en el periodo revisado: 11
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-18 a 2026-12-27
+Ejecucion: 2026-12-27 14:58:41 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+Sin nuevas incorporaciones en este TXT; las coincidencias detectadas ya estaban registradas.
+
+Novedades incorporadas en esta ejecucion: 0
+Coincidencias totales en el periodo revisado: 8
+Incidencias: 10
+- 2026-12-18: BOE: URLError: <urlopen error timed out>
+- 2026-12-19: BOE: URLError: <urlopen error timed out>
+- 2026-12-20: BOE: URLError: <urlopen error timed out>
+- 2026-12-21: BOE: URLError: <urlopen error timed out>
+- 2026-12-22: BOE: URLError: <urlopen error timed out>
+- 2026-12-23: BOE: URLError: <urlopen error timed out>
+- 2026-12-24: BOE: URLError: <urlopen error timed out>
+- 2026-12-25: BOE: URLError: <urlopen error timed out>
+- 2026-12-26: BOE: URLError: <urlopen error timed out>
+- 2026-12-27: BOE: URLError: <urlopen error timed out>
