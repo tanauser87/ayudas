@@ -11911,3 +11911,40 @@ Incidencias: 10
 - 2026-12-25: BOE: URLError: <urlopen error timed out>
 - 2026-12-26: BOE: URLError: <urlopen error timed out>
 - 2026-12-27: BOE: URLError: <urlopen error timed out>
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-19 a 2026-12-28
+Ejecucion: 2026-12-28 18:02:56 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Extracto de la Orden de 18 de diciembre de 2026, por la que se aprueban las bases reguladoras para la concesión de subvenciones, en régimen de concurrencia competitiva, para la rehabilitación en materia de accesibilidad de edificios de tipología residencial colectiva en la Comunidad Autónoma de Andalucía y se efectúa su convocatoria para el ejercicio 2027.
+Entidad convocante: Consejería de Vivienda, Juventud y Ordenación del Territorio
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-28
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-28
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: un mes
+Dia incorporado al TXT: 2026-12-28
+Beneficiarios/encaje detectado: re de 2026, publicada en el Boletín Oficial de la Junta de Andalucía. Tercero. Personas y entidades beneficiarias. Podrán solicitar y ser beneficiarias de subvenciones para la rehabilitación en materia de accesibilidad en edificios de tipología residencial colectiva en la Comunidad Autónoma de Andalucía, según lo dispuesto en el apartado 4.a).1.º del Cuadro Resumen publicado como anexo a la Orden
+Coincidencias: subvenciones, bases reguladoras, convocatoria, juventud
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/248/3.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/248/BOJA26-248-00003-16983-01_00348208.pdf
+
+2. Orden de 18 de diciembre de 2026, por la que se aprueban las bases reguladoras para la concesión de subvenciones, en régimen de concurrencia competitiva, para la rehabilitación en materia de accesibilidad de edificios de tipología residencial colectiva en la Comunidad Autónoma de Andalucía y se efectúa su convocatoria para el ejercicio 2027.
+Entidad convocante: Consejería de Vivienda, Juventud y Ordenación del Territorio
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-28
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-28
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: seis mes
+Dia incorporado al TXT: 2026-12-28
+Beneficiarios/encaje detectado: e prevén rendimientos financieros que se generen por los fondos librados a las personas y entidades beneficiarias. Las presentes bases reguladoras contemplan, la obligatoriedad de relacionarse con la Administración utilizando sólo medios electrónicos, ya que sus destinatarias, las comunidades de propietarios o agrupaciones de las mismas, como entidades sin personalidad jurídica, vienen obligadas a
+Coincidencias: subvenciones, bases reguladoras, convocatoria, juventud
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/248/2.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/248/BOJA26-248-00048-16982-01_00348207.pdf
+
+Novedades incorporadas en esta ejecucion: 2
+Coincidencias totales en el periodo revisado: 7
