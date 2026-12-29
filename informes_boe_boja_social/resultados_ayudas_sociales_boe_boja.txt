@@ -11948,3 +11948,66 @@ PDF oficial: https://www.juntadeandalucia.es/boja/2026/248/BOJA26-248-00048-1698
 
 Novedades incorporadas en esta ejecucion: 2
 Coincidencias totales en el periodo revisado: 7
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-20 a 2026-12-29
+Ejecucion: 2026-12-29 16:17:43 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Extracto del Acuerdo de 23 de noviembre de 2026 de la Comisión Ejecutiva del Patronato de la Fundación Víctimas del Terrorismo -FVT- por el que se convocan las ayudas en colaboración para la participación por parte de la Fundación Víctimas del Terrorismo en proyectos de apoyo a las víctimas del terrorismo -Ejercicio 2027- desarrollados por otras entidades, organismos e instituciones, cuyos fines sean compatibles con los de la FVT
+Entidad convocante: MINISTERIO DEL INTERIOR
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-29
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-29
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: un mes
+Dia incorporado al TXT: 2026-12-29
+Beneficiarios/encaje detectado: nal de Subvenciones (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/951987) Primero.- Beneficiarios. Asociaciones, fundaciones, entidades e instituciones sin ánimo de lucro cuyo objeto principal sea la atención a las víctimas del terrorismo o el desarrollo de actividades en homenaje a víctimas del terrorismo, además de las universidades y demás instituciones que desarrollen actividad
+Coincidencias: subvenciones, ayuda, ayudas, bases reguladoras, convocatoria, convocan, sin animo de lucro, sin ánimo de lucro, asociaciones, fundaciones, fundacion, fundación
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42912
+PDF oficial: https://www.boe.es/boe/dias/2026/12/29/pdfs/BOE-B-2026-42912.pdf
+
+2. Resolución de 18 de diciembre de 2026, de la Delegación Territorial de Sanidad y Consumo en Jaén, por la que se hace pública la relación de subvenciones concedidas en régimen de concurrencia competitiva, para el mantenimiento de sedes y sostenimiento de la actividad ordinaria de las entidades privadas sin ánimo de lucro, en materia de drogodependencias y adicciones, durante el ejercicio 2026.
+Entidad convocante: Consejería de Presidencia, Sanidad y Emergencias
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-29
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2026-12-29
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2026-12-29
+Beneficiarios/encaje detectado: cadas al ámbito de las adicciones. 1300020000 G/31B/ 48202 / 23 01 Subvenciones concedidas: ENTIDAD BENEFICIARIA CUANTÍA ASOCIACIÓN JIENNENSE DE ALCOHÓLICOS REHABILITADOS DE JAÉN «AJAR» 14.978,45 € ASOCIACIÓN PROVINCIAL LINARENSE DE JUGADORES EN REHABILITACIÓN «APLIJER» 2.496,35 € FUNDACIÓN PROYECTO HOMBRE JAÉN 25.068,21 € ASOCIACIÓN JIENNENSE DE JUGADORES/AS EN REHABILITACIÓN «AJIJER» 6.179,47 €
+Coincidencias: subvenciones, sin animo de lucro, sin ánimo de lucro
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/249/23.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/249/BOJA26-249-00001-17104-01_00348329.pdf
+
+3. Extracto de la Orden de 28 de diciembre de 2026, de la Consejería de Vivienda, Juventud y Ordenación del Territorio por la que se convocan para el ejercicio 2027, en régimen de concurrencia no competitiva, subvenciones destinadas al fomento de la oferta de vivienda asequible en alquiler o cesión de uso mediante fórmulas de colaboración público-privada, y se efectúa su convocatoria para el ejercicio 2027. Fomento del parque de viviendas protegidas en alquiler.
+Entidad convocante: Consejería de Vivienda, Juventud y Ordenación del Territorio
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-29
+Fecha de apertura: 1 de febrero de 2027
+Fecha de cierre: 31 de julio de 2027
+Dia incorporado al TXT: 2026-12-29
+Beneficiarios/encaje detectado: ación público-privada, que se vayan a destinar al alquiler asequible. Segundo. Personas o entidades beneficiarias. Podrán ser beneficiarias de las subvenciones las personas y entidades descritas en el apartado 4.a).1.º del Cuadro Resumen publicado como anexo a la Orden de 28 de diciembre de 2026, que deberán reunir los requisitos establecidos en el apartado 4.a).2º Tercero. Objeto. Estas subvencio
+Coincidencias: subvenciones, convocatoria, convocan, juventud
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/524/2.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/524/BOJA26-524-00002-17331-01_00348556.pdf
+
+4. Orden de 28 de diciembre de 2026, por la que se aprueban las bases reguladoras para la concesión de subvenciones, en régimen de concurrencia no competitiva, destinadas al fomento de la oferta de vivienda asequible en alquiler o cesión de uso mediante fórmulas de colaboración público-privada, y se efectúa su convocatoria para el ejercicio 2027. Fomento del parque de viviendas protegidas en alquiler.
+Entidad convocante: Consejería de Vivienda, Juventud y Ordenación del Territorio
+Fuente: BOJA
+Ambito: Andalucia
+Dia publicado en BOE/BOJA: 2026-12-29
+Fecha de apertura: 1 de febrero de 2027
+Fecha de cierre: 31 de julio de 2027
+Dia incorporado al TXT: 2026-12-29
+Beneficiarios/encaje detectado: ra adoptar y notificar la resolución del procedimiento de concesión de las subvenciones. Podrán ser beneficiarias de estas ayudas las administraciones públicas, los organismos públicos y demás entidades de derecho público, así como las empresas privadas, públicas, público-privadas, las fundaciones, las sociedades mercantiles mixtas que cumplan con el objeto de la ejecución de obras o prestación de
+Coincidencias: subvenciones, bases reguladoras, convocatoria, juventud
+Enlace oficial: https://www.juntadeandalucia.es/boja/2026/524/1.html
+PDF oficial: https://www.juntadeandalucia.es/boja/2026/524/BOJA26-524-00036-17330-01_00348555.pdf
+
+Novedades incorporadas en esta ejecucion: 4
+Coincidencias totales en el periodo revisado: 9
