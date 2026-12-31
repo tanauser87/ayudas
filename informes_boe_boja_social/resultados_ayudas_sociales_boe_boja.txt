@@ -12048,3 +12048,27 @@ PDF oficial: https://www.juntadeandalucia.es/boja/2026/250/BOJA26-250-00003-1717
 
 Novedades incorporadas en esta ejecucion: 2
 Coincidencias totales en el periodo revisado: 9
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-22 a 2026-12-31
+Ejecucion: 2026-12-31 15:47:05 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Extracto de la Orden de 29 de diciembre de 2026 por la que se convocan subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación, promovidos por entidades sin ánimo de lucro, durante el ejercicio de 2026
+Entidad convocante: MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2026-12-31
+Fecha de apertura: 29 de diciembre de 2026
+Fecha de cierre: No publicada como fecha cerrada; plazo indicado: dos mes
+Dia incorporado al TXT: 2026-12-31
+Beneficiarios/encaje detectado: onal de Subvenciones (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/950093) Primero. Beneficiarios: Podrán ser beneficiarias las entidades sin ánimo de lucro de forma individual, así como las federaciones, confederaciones o agrupaciones de las mismas, incluidas las federaciones de entidades locales y las cámaras de comercio en tanto que actúen como corporaciones de derecho público
+Coincidencias: subvenciones, ayudas, bases reguladoras, convocatoria, convocan, financiacion, financiación, entidades sin animo de lucro, entidades sin ánimo de lucro, sin animo de lucro, sin ánimo de lucro
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43021
+PDF oficial: https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-43021.pdf
+
+Novedades incorporadas en esta ejecucion: 1
+Coincidencias totales en el periodo revisado: 9
