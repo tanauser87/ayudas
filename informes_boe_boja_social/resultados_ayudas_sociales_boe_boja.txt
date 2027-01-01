@@ -12072,3 +12072,27 @@ PDF oficial: https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-43021.pdf
 
 Novedades incorporadas en esta ejecucion: 1
 Coincidencias totales en el periodo revisado: 9
+
+------------------------------------------------------------------------
+
+ACTUALIZACION BOE/BOJA - SUBVENCIONES PARA ENTIDADES SOCIALES
+Periodo revisado: 2026-12-23 a 2027-01-01
+Ejecucion: 2027-01-01 16:13:38 CET
+Fuentes: BOE y BOJA.
+Filtro: subvenciones/ayudas con indicios de entidades sociales, tercer sector, asociaciones, fundaciones, ONG o fines sociales.
+
+1. Resolución de 22 de diciembre de 2026, de la Secretaría de Estado de Derechos Sociales, por la que se corrigen errores en la de 26 de junio de 2026, por la que se inicia el procedimiento para la selección de operaciones de acompañamiento a recursos residenciales del sistema de protección a la infancia (medida 7.L.03) y de formación de profesionales (medida 7.L.04), a cofinanciar por el Fondo Social Europeo Plus (FSE+), el marco del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza.
+Entidad convocante: MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030
+Fuente: BOE
+Ambito: Estatal
+Dia publicado en BOE/BOJA: 2027-01-01
+Fecha de apertura: No publicada expresamente; publicacion oficial: 2027-01-01
+Fecha de cierre: No publicada expresamente; revisar el texto oficial
+Dia incorporado al TXT: 2027-01-01
+Beneficiarios/encaje detectado: s del proyecto (nombre del proyecto o proyectos) promovido por la entidad (nombre de la entidad del tercer sector o de economía social solicitante) y las condiciones generales de presentación y ejecución descritas en la solicitud de selección de operaciones (anexo IV) y memoria explicativa de la operación (anexo V). Asimismo, manifiesto la veracidad de toda la información recogida en el presente d
+Coincidencias: ayudas, tercer sector, inclusion social, inclusión social, pobreza, infancia
+Enlace oficial: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-84
+PDF oficial: https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-84.pdf
+
+Novedades incorporadas en esta ejecucion: 1
+Coincidencias totales en el periodo revisado: 10
